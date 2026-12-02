@@ -141,6 +141,7 @@ Skill bir iş akışı talimatıdır; MCP araç ve veri bağlantısı sağlar. �
 - [Awesome Claude Skills](https://github.com/travisvn/awesome-claude-skills): skill keşif listesi.
 - [shadcn MCP](https://ui.shadcn.com/docs/mcp): registry erişimi.
 - [Figma MCP](https://developers.figma.com/docs/figma-mcp-server/): tasarım bağlamı.
+- [Kite](https://kite.new): ajanların barındırılan MCP sunucusu üzerinden ekiple aynı dosyada düzenlenebilir katmanlar çizdiği tasarım aracı; ücretsiz/ücretli planlar.
 - [Context7](https://github.com/upstash/context7): dokümantasyon araçları.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp): tarayıcı otomasyonu.
 - [MCP Servers](https://github.com/modelcontextprotocol/servers): referans sunucular ve bağlantılar.
